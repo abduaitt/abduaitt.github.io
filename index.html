@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Abduait Kyzdarbek — AI Filmmaker · Director · Director of Photography</title>
+<meta name="description" content="AI filmmaker, director and cinematographer from Almaty. Cinematic AI films staged like a real shoot: lens, light, blocking, cut.">
+<meta name="theme-color" content="#0d0c0b">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abduaitt.github.io/">
+<meta property="og:title" content="Abduait Kyzdarbek — AI Filmmaker · Director · DoP">
+<meta property="og:description" content="Cinematic AI films staged like a real shoot. Five years in the camera department. Almaty.">
+<meta property="og:image" content="https://abduaitt.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://abduaitt.github.io/og.jpg">
+<link rel="canonical" href="https://abduaitt.github.io/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a filmmaker's portfolio for a studio hiring creators
+   IDEA a film programme: each work opens like a screening, with its frames on a strip and its credits block
+   PICTURE full-bleed looping footage from the main AI film behind the name
+   COLOUR night ground #0d0c0b, warm ink #f3ede4, desert orange #ff7a1f leads, ember #d23a1e supports
+   TYPE Big Shoulders Display (credit-block condensed) + Inter
+   LAYOUT laptop: hero full width, name bottom-left, figures bottom-right; films as wide screens with credits beside; phone: everything stacks, hero 78svh */
+:root{color-scheme:dark;--bg:#0d0c0b;--panel:#171513;--ink:#f3ede4;--mute:#a39a8f;--line:#2b2723;--acc:#ff7a1f;--ember:#d23a1e}
+*{box-sizing:border-box;min-width:0}
+html,body{background:var(--bg)}
+body{color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.d{font-family:"Big Shoulders Display",Impact,sans-serif;font-weight:800;line-height:.95;letter-spacing:-.005em;text-transform:uppercase}
+h2.d{font-size:clamp(44px,6.4vw,84px);margin:0}
+h3.d{font-size:clamp(36px,4.6vw,60px);margin:0}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--ink);max-width:62ch}
+.mute{color:var(--mute)}
+/* header */
+.top{position:absolute;inset:0 0 auto 0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:calc(env(safe-area-inset-top,0px) + 18px) max(5vw,16px,env(safe-area-inset-right,0px)) 0 max(5vw,16px,env(safe-area-inset-left,0px))}
+.top .mark{font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.01em}
+.top nav{display:flex;gap:clamp(12px,2.2vw,28px);flex-wrap:wrap;justify-content:flex-end}
+.top nav a{text-decoration:none;font-size:14px;font-weight:500;opacity:.88}
+.top nav a:hover{opacity:1;color:var(--acc)}
+/* hero */
+.hero{position:relative;min-height:min(86svh,900px);display:grid;align-items:end;overflow:hidden;background:#000}
+.hero video,.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,12,11,.55) 0%,rgba(13,12,11,0) 22%,rgba(13,12,11,0) 45%,rgba(13,12,11,.92) 100%)}
+.hero .in{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px;align-items:end;padding-bottom:clamp(96px,9vw,120px)}
+.cue{position:absolute;left:50%;bottom:18px;z-index:3;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-size:13px;font-weight:600}
+.cue .ring{width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(243,237,228,.7);display:grid;place-items:center;background:rgba(13,12,11,.35)}
+.cue svg{width:16px;height:16px;fill:none;stroke:var(--acc);stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round;animation:bob 1.6s ease-in-out infinite}
+.cue:hover .ring{background:var(--acc);border-color:var(--acc)}
+.cue:hover svg{stroke:#140b04}
+@keyframes bob{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
+.hero h1{font-size:clamp(64px,11.5vw,168px);margin:0}
+.hero h1 span{display:block}
+.hero .role{font-size:clamp(17px,1.6vw,21px);margin:18px 0 0;max-width:40ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid rgba(243,237,228,.5)}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#140b04}
+.btn:hover{transform:translateY(-1px)}
+.btn svg{width:12px;height:12px;fill:currentColor}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;border-top:1px solid rgba(243,237,228,.35);padding-top:16px}
+.fig b{display:block;font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:clamp(34px,3.6vw,52px);line-height:1;color:var(--acc);white-space:nowrap}
+.fig span{display:block;font-size:13px;line-height:1.35;color:#ddd5ca;margin-top:6px}
+/* film blocks */
+.film{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:clamp(24px,3vw,44px);align-items:start;margin-top:44px}
+.screen{position:relative;display:block;overflow:hidden;background:#000;border-radius:4px}
+.screen video,.screen img{display:block;width:100%;height:100%;object-fit:cover}
+.screen.scope{aspect-ratio:2.3/1}
+.screen.academy{aspect-ratio:4/3}
+.screen .tag{position:absolute;left:14px;bottom:12px;display:inline-flex;align-items:center;gap:8px;background:rgba(13,12,11,.78);padding:8px 14px;border-radius:999px;font-size:14px;font-weight:600}
+.screen .tag i{width:9px;height:9px;border-radius:50%;background:var(--acc)}
+.screen:hover .tag{background:var(--acc);color:#140b04}
+.screen:hover .tag i{background:#140b04}
+.num{font-family:"Big Shoulders Display",sans-serif;font-weight:800;color:var(--acc);font-size:20px;margin-bottom:10px}
+.credits{margin-top:20px;display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:18px;row-gap:8px;font-size:14.5px;border-top:1px solid var(--line);padding-top:16px}
+.credits dt{color:var(--mute)}
+.credits dd{margin:0}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px;margin-top:6px}
+.strip img{width:100%;aspect-ratio:2.3/1;object-fit:cover;display:block;border-radius:2px}
+.strip.ac img{aspect-ratio:4/3}
+.watch{margin-top:20px}
+/* viral */
+.viral{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.cover{position:relative;display:block;overflow:hidden;border-radius:4px;background:#000}
+.cover img{display:block;width:100%;height:100%;object-fit:cover}
+.play{position:absolute;left:50%;top:50%;width:30%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:var(--acc);display:grid;place-items:center;box-shadow:0 0 0 6px rgba(13,12,11,.35)}
+.play::before{content:"";margin-left:9%;border-style:solid;border-width:clamp(10px,2.4vw,22px) 0 clamp(10px,2.4vw,22px) clamp(16px,3.6vw,34px);border-color:transparent transparent transparent #140b04}
+.cover:hover .play{background:#fff}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:26px 0}
+.stats b{display:block;font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:clamp(44px,5.2vw,76px);line-height:.95}
+.stats span{color:var(--mute);font-size:14px}
+/* experiments */
+.exp{display:grid;grid-template-columns:minmax(0,1.1fr) repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px);align-items:end;margin-top:40px}
+.exp .cover{aspect-ratio:9/16}
+.exp .cap{margin-top:10px;font-weight:600}
+.exp .cap span{display:block;font-weight:400;color:var(--mute);font-size:14px}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin-top:40px;border-top:2px solid var(--acc)}
+.step{padding:18px 18px 0 0;position:relative}
+.step::before{content:"";position:absolute;top:-8px;left:0;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--acc)}
+.step b{display:block;font-family:"Big Shoulders Display",sans-serif;font-weight:800;font-size:26px;line-height:1.05;text-transform:uppercase;margin-top:6px}
+.step p{margin:8px 0 0;color:#cfc6ba;font-size:14.5px}
+/* cinematography */
+.dop{background:#141210}
+.reels{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,2vw,24px);margin-top:40px}
+.reels .screen{aspect-ratio:16/9}
+.reels .screen img{filter:saturate(.95)}
+.grid9{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}
+.grid9 img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:2px}
+.clist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px;border-top:1px solid var(--line);padding-top:24px;font-size:15px}
+.clist h4{margin:0 0 8px;font-size:14px;color:var(--mute);font-weight:500}
+.clist p{margin:0}
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,4vw,64px);align-items:center}
+.about img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:4px;filter:grayscale(1) contrast(1.05)}
+.contact{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:24px;row-gap:10px;margin-top:28px;font-size:17px}
+.contact dt{color:var(--mute);font-size:14px;padding-top:3px}
+.contact dd{margin:0;overflow-wrap:anywhere}
+.contact a{text-decoration:none;border-bottom:1px solid rgba(255,122,31,.6)}
+.contact a:hover{color:var(--acc)}
+.copy{margin-left:10px;min-height:32px;padding:0 12px;border-radius:999px;border:1px solid rgba(243,237,228,.4);background:transparent;color:var(--ink);font:600 13px Inter,system-ui,sans-serif;cursor:pointer;vertical-align:middle}
+.copy:hover{border-color:var(--acc);color:var(--acc)}
+footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mute);font-size:14px;padding-block:24px}
+.sechead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap}
+.sechead p{margin:0;max-width:52ch;color:#cfc6ba}
+@media(max-width:900px){
+ .hero .in{grid-template-columns:minmax(0,1fr);gap:28px}
+ .film,.viral,.about,.reels{grid-template-columns:minmax(0,1fr)}
+ .exp{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .exp .intro{grid-column:1/-1}
+ .steps{grid-template-columns:minmax(0,1fr);border-top:0;border-left:2px solid var(--acc);margin-left:7px}
+ .step{padding:0 0 22px 24px}
+ .step::before{top:2px;left:-8px}
+ .strip{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .grid9{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .clist{grid-template-columns:minmax(0,1fr);gap:18px}
+ .about img{max-width:360px}
+}
+@media(max-width:600px){
+ .hero{min-height:78svh}
+ .top nav a:not(.k){display:none}
+ .figs{gap:10px}
+ .fig span{font-size:12px}
+ .exp{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .exp .cap{font-size:13px}
+ .exp .cap span{display:none}
+ .hero .in{padding-bottom:88px}
+ .cue>span:first-child{display:none}
+}
+@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}.cue svg{animation:none}}
+</style>
+
+<header class="top">
+  <a class="mark" href="#top">AK</a>
+  <nav><a href="#films">AI films</a><a href="#lab">Experiments</a><a href="#process">Process</a><a href="#dop">Cinematography</a><a class="k" href="#contact">Contact</a></nav>
+</header>
+
+<section class="hero" id="top">
+  <img class="poster" src="img/d_wide.jpg" alt="">
+  <video id="heroVid" muted playsinline autoplay preload="auto" poster="img/d_wide.jpg"></video>
+  <div class="in band wrap" style="width:100%">
+    <div>
+      <h1 class="d"><span>Abduait</span><span>Kyzdarbek</span></h1>
+      <p class="role">AI filmmaker, director and cinematographer from Almaty. I direct AI films the way I shot real ones: lens, light, blocking, cut.</p>
+      <div class="btns">
+        <a class="btn main" href="https://www.instagram.com/reel/DgNVKKbRPMU/"><svg viewBox="0 0 10 10"><path d="M1 0l9 5-9 5z"/></svg>Watch the main film</a>
+        <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aboka0400@gmail.com" target="_blank" rel="noopener">Email me</a>
+      </div>
+    </div>
+    <div class="figs">
+      <div class="fig"><b>160K</b><span>views on my first AI reel</span></div>
+      <div class="fig"><b>5</b><span>years on real film sets, camera department</span></div>
+      <div class="fig"><b>2</b><span>AI films made in November 2026</span></div>
+    </div>
+  </div>
+  <a class="cue" href="#films"><span>Scroll to the films</span><span class="ring"><svg viewBox="0 0 16 16"><path d="M3 6l5 5 5-5"/></svg></span></a>
+</section>
+
+<section class="band" id="films" style="padding-top:clamp(22px,3vw,34px)"><div class="wrap">
+  <div class="sechead"><h2 class="d">AI films</h2><p>Made end to end on Higgsfield. Every shot is planned like a real set-up: lens in millimetres, where the light comes from, where the actor ends up.</p></div>
+
+  <div class="film">
+    <div>
+      <a class="screen scope" href="https://www.instagram.com/reel/DgNVKKbRPMU/">
+        <video class="loop" data-src="vid/024957_af43.mp4" muted loop playsinline poster="img/d_aerial.jpg"></video>
+        <span class="tag"><i></i>Watch on Instagram</span>
+      </a>
+      <div class="strip">
+        <img src="img/d_wide.jpg" alt="" loading="lazy"><img src="img/d_cab.jpg" alt="" loading="lazy"><img src="img/d_scream.jpg" alt="" loading="lazy"><img src="img/d_bike.jpg" alt="" loading="lazy"><img src="img/d_car.jpg" alt="" loading="lazy"><img src="img/d_driver.jpg" alt="" loading="lazy">
+      </div>
+    </div>
+    <div>
+      <div class="num">01 · Main film</div>
+      <h3 class="d">The Road Spares No One</h3>
+      <p class="lead" style="margin-top:14px">A chase across open desert: a biker, a furious excavator driver and a stripped rally car tearing across the dunes. Action-film staging, wide lenses close to the faces, hard sun.</p>
+      <dl class="credits">
+        <dt>Role</dt><dd>Director, AI generation, edit</dd>
+        <dt>Tools</dt><dd>Higgsfield · Seedance 2.5</dd>
+        <dt>Made</dt><dd>November 2026</dd>
+        <dt>Scale</dt><dd>about 3,000 credits</dd>
+        <dt>Format</dt><dd>2.3:1 scope</dd>
+      </dl>
+      <div class="watch"><a class="btn main" href="https://www.instagram.com/reel/DgNVKKbRPMU/"><svg viewBox="0 0 10 10"><path d="M1 0l9 5-9 5z"/></svg>Watch the film</a></div>
+    </div>
+  </div>
+
+  <div class="film" style="margin-top:clamp(56px,7vw,96px)">
+    <div>
+      <a class="screen academy" href="https://www.instagram.com/reel/DfoeF01NvxV/">
+        <video class="loop" data-src="vid/185946_a68d.mp4" muted loop playsinline poster="img/p_wings.jpg"></video>
+        <span class="tag"><i></i>Watch on Instagram</span>
+      </a>
+    </div>
+    <div>
+      <div class="num">02</div>
+      <h3 class="d">Rock Through Time</h3>
+      <p class="lead" style="margin-top:14px">A rock guitarist alone in a garage at night: cigar, one warm practical light, wings on his jacket. Then a portal opens behind him, and the story crosses into the steppe of the past.</p>
+      <dl class="credits">
+        <dt>Role</dt><dd>Director, AI generation, edit</dd>
+        <dt>Tools</dt><dd>Higgsfield · Seedance 2.5</dd>
+        <dt>Made</dt><dd>November 2026</dd>
+        <dt>Scale</dt><dd>about 1,500 credits</dd>
+        <dt>Format</dt><dd>4:3</dd>
+      </dl>
+      <div class="strip ac" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-top:18px">
+        <img src="img/p_cigar.jpg" alt="" loading="lazy"><img src="img/p_wings.jpg" alt="" loading="lazy"><img src="img/p_garage.jpg" alt="" loading="lazy">
+      </div>
+      <div class="watch"><a class="btn main" href="https://www.instagram.com/reel/DfoeF01NvxV/"><svg viewBox="0 0 10 10"><path d="M1 0l9 5-9 5z"/></svg>Watch the film</a></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="band" style="background:#141210"><div class="wrap viral">
+  <a class="cover" href="https://vt.tiktok.com/ZSs9bw5Dg/" style="aspect-ratio:4/3"><img src="img/viral.jpg" alt="" loading="lazy"><span class="play"></span></a>
+  <div>
+    <div class="num">03 · Trend reel</div>
+    <h3 class="d">Kazakh heritage, gone viral</h3>
+    <div class="stats">
+      <div><b>160K</b><span>views</span></div>
+      <div><b>20K+</b><span>likes</span></div>
+      <div><b>2.1K</b><span>saves</span></div>
+    </div>
+    <p class="lead">My first AI reel, made on 5 November 2026 for TikTok. Short, absurd and rooted in where I come from: the kind of idea people send to friends.</p>
+    <div class="watch"><a class="btn main" href="https://vt.tiktok.com/ZSs9bw5Dg/"><svg viewBox="0 0 10 10"><path d="M1 0l9 5-9 5z"/></svg>Watch on TikTok</a></div>
+  </div>
+</div></section>
+
+<section class="band" id="lab"><div class="wrap">
+  <div class="exp">
+    <div class="intro">
+      <h2 class="d">Blender to Seedance</h2>
+      <p class="lead" style="margin-top:18px">Experiments. I block the camera in Blender, using my iPhone as a virtual camera, then hand that exact move to Seedance 2.5. The AI gets a real camera move instead of a guess.</p>
+    </div>
+    <div><a class="cover" href="https://www.instagram.com/reel/Df5NQ65RVzL/"><img src="img/bl_Df5NQ65RVzL.jpg" alt="" loading="lazy"><span class="play"></span></a><div class="cap">Fall<span>Free fall between towers</span></div></div>
+    <div><a class="cover" href="https://www.instagram.com/reel/DfcbOoOIR5S/"><img src="img/bl_DfcbOoOIR5S.jpg" alt="" loading="lazy"><span class="play"></span></a><div class="cap">Ranch<span>Pickup at golden hour</span></div></div>
+    <div><a class="cover" href="https://www.instagram.com/reel/DfghbumIavD/"><img src="img/bl_DfghbumIavD.jpg" alt="" loading="lazy"><span class="play"></span></a><div class="cap">Shower<span>Close-up, wet skin, hard light</span></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="process" style="padding-top:0"><div class="wrap">
+  <div class="sechead"><h2 class="d">How I make a film</h2><p>The same order as a real production. It is what keeps faces, costumes and locations from drifting between shots.</p></div>
+  <div class="steps">
+    <div class="step"><b>Script</b><p>Each scene gets a goal, an entry and a cut point before anything is generated.</p></div>
+    <div class="step"><b>Direction</b><p>Blocking, shot list, lens in mm. My signature: ultra-wide 12–16 mm close to the actors.</p></div>
+    <div class="step"><b>Look</b><p>Characters, wardrobe and locations built as reference sheets and Elements.</p></div>
+    <div class="step"><b>Generate</b><p>Seedance 2.5 or MAGI-2, with camera moves blocked in Blender first.</p></div>
+    <div class="step"><b>Test and cut</b><p>Every take logged as held or broken, then cut and scored. Colour is set in the prompt, not in the grade.</p></div>
+  </div>
+</div></section>
+
+<section class="band dop" id="dop"><div class="wrap">
+  <div class="sechead"><h2 class="d">Cinematography</h2><p>Before AI: five years in the camera department as Director of Photography, 1st AC, 2nd AC and gaffer on features, music videos and live shows.</p></div>
+  <div class="reels">
+    <a class="screen" href="https://www.instagram.com/reel/DYmpq3EIeHG/"><img src="img/dop_02.jpg" alt="" loading="lazy"><span class="tag"><i></i>DoP showreel · short films</span></a>
+    <a class="screen" href="https://www.instagram.com/reel/Dd30IPLM5d3/"><img src="img/dop_03.jpg" alt="" loading="lazy"><span class="tag"><i></i>Commercial reel</span></a>
+  </div>
+  <div class="grid9">
+    <img src="img/dop_06.jpg" alt="" loading="lazy"><img src="img/dop_04.jpg" alt="" loading="lazy"><img src="img/dop_07.jpg" alt="" loading="lazy">
+    <img src="img/dop_05.jpg" alt="" loading="lazy"><img src="img/dop_10.jpg" alt="" loading="lazy"><img src="img/dop_08.jpg" alt="" loading="lazy">
+  </div>
+  <div class="clist">
+    <div><h4>Productions</h4><p>Tartaria Films · Juz Entertainment · Art Dealers · Salem Entertainment · Kazakhfilm</p></div>
+    <div><h4>Feature films</h4><p>AURU · 37 · QAITADAN · BERKUT · GASHYQPYN SAGAN</p></div>
+    <div><h4>Music videos and live</h4><p>Ulukmanapo · 6ELLUCCI · Kalifarniya · JAMAL &amp; GANJA, A.BOO · Tartaria Live</p></div>
+  </div>
+</div></section>
+
+<section class="band" id="contact"><div class="wrap about">
+  <img src="img/dop_01.jpg" alt="Abduait on set behind a camera crane" loading="lazy">
+  <div>
+    <h2 class="d">Let's make the next one</h2>
+    <p class="lead" style="margin-top:18px">I studied feature film directing at the T. Zhurgenov Kazakh National Academy of Arts and grew up on set: art department, lighting, then camera. Now I put all of it into AI film. I chase full realism, test every new model the week it lands, and learn fast.</p>
+    <dl class="contact">
+      <dt>Email</dt><dd><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aboka0400@gmail.com" target="_blank" rel="noopener">aboka0400@gmail.com</a> <button class="copy" type="button" data-copy="aboka0400@gmail.com">Copy</button></dd>
+      <dt>Phone</dt><dd>+7 777 025 40 62</dd>
+      <dt>Telegram</dt><dd><a href="https://t.me/abduaitt">@abduaitt</a></dd>
+      <dt>Instagram</dt><dd><a href="https://www.instagram.com/abduaitt/">@abduaitt</a></dd>
+      <dt>TikTok</dt><dd><a href="https://www.tiktok.com/@abduaitt">@abduaitt</a></dd>
+      <dt>Based in</dt><dd>Almaty, Kazakhstan · Kazakh, Russian, English</dd>
+    </dl>
+  </div>
+</div></section>
+
+<footer class="band" style="padding-block:24px"><div class="wrap" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;width:100%"><span>Abduait Kyzdarbek · Portfolio 2026</span><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=aboka0400@gmail.com" target="_blank" rel="noopener" style="text-decoration:none">aboka0400@gmail.com</a></div></footer>
+
+<script>
+{
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const hero = document.getElementById('heroVid');
+  const clips = ['vid/045249_dd9d.mp4','vid/065138_6ec4.mp4','vid/051051_87ee.mp4'];
+  let i = 0;
+  const playHero = () => { hero.src = clips[i]; const p = hero.play(); if (p) p.catch(() => {}); };
+  if (!reduce && hero) {
+    hero.addEventListener('ended', () => { i = (i + 1) % clips.length; playHero(); });
+    hero.addEventListener('playing', () => { const po = document.querySelector('.hero .poster'); if (po) po.style.opacity = 0; });
+    playHero();
+  }
+  document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', () => {
+    const t = b.dataset.copy;
+    const done = ok => { b.textContent = ok ? 'Copied' : 'Select and copy'; setTimeout(() => { b.textContent = 'Copy'; }, 1800); };
+    try { navigator.clipboard.writeText(t).then(() => done(true), () => done(false)); } catch (e) { done(false); }
+  }));
+  const loops = document.querySelectorAll('video.loop');
+  if (!reduce && 'IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      const v = e.target;
+      if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; const p = v.play(); if (p) p.catch(() => {}); }
+      else v.pause();
+    }), {threshold: .25});
+    loops.forEach(v => io.observe(v));
+  }
+}
+</script>
